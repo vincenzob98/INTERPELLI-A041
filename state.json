@@ -325,7 +325,14 @@
 "https://www.istruzionepiemonte.it/torino/2026/11/26/interpello-su-territorio-nazionale-c-d-c-a041-scienze-e-tecnologie-informatiche-a-s-2026-2027-istituto-ferraris-brunelleschi-empoli-fi/": "2026-11-26T23:41:39",
 "https://www.mim.gov.it/web/milano/-/iis-a-bernocchi-legnano-1": "2026-11-27T15:21:13",
 "https://www.istruzionepiemonte.it/biella/avviso-di-interpello-su-territorio-nazionale-c-d-c-a041-scienze-e-tecnologie-informatiche-a-s-2026-2027-istituto-ferraris-brunelleschi-empoli-fi-2/": "2026-11-27T15:21:13",
-"https://fe.istruzioneer.gov.it/2026/11/30/interpello-per-supplenza-su-classe-di-concorso-a041-scienze-e-tecnologie-informatiche-12/": "2026-11-30T11:25:15"
+"https://fe.istruzioneer.gov.it/2026/11/30/interpello-per-supplenza-su-classe-di-concorso-a041-scienze-e-tecnologie-informatiche-12/": "2026-11-30T11:25:15",
+"https://www.mim.gov.it/web/milano/-/iis-s-allende-milano": "2026-12-01T13:11:34",
+"https://www.usppesarourbino.it/wp-content/uploads/2026/11/Interpello-A041.zip": "2026-12-01T13:11:34",
+"https://padova.istruzioneveneto.gov.it/2026/12/01/i-i-s-euganeo-di-este-interpello-per-classe-di-concorso-a041-n-1-posto-18h-dal-04-12-2026-al-31-08-2027/": "2026-12-01T13:11:34",
+"https://www.atpromaistruzione.it/atp/wp-content/uploads/2026/12/I.T.I.S.-ARMELLINI-041.pdf": "2026-12-01T13:11:34",
+"https://www.istruzionepiemonte.it/cuneo/interpelli-fino-al-30-06-2027-c-d-c-a020-a026-a034-a041-a045-a22-as2b-as2c-presso-listituto-paritario-normanno-di-aversa/": "2026-12-01T13:11:34",
+"https://www.ustfoggia.it/2026/12/01/interpelli-per-supplenze-classi-di-concorso-a020-a026-a034-a041-a045-as2b-as2c-istituto-paritario-normanno-di-aversa/": "2026-12-01T13:11:34",
+"https://www.ust.fi.it/interpello-nazionale-classi-di-concorso-a020-a026-a041-a045-as2b-as2c/": "2026-12-01T13:11:34"
 },
 "fps": {
 "969c92e1f644f76e": "2026-11-04T18:48:19",
@@ -391,7 +398,10 @@
 "RMTF02000R||2026-11-26": "2026-11-24T19:44:58",
 "FIIS012007|12|2026-12-22": "2026-11-24T19:44:58",
 "RMIS121002||2026-11-25": "2026-11-25T13:21:44",
-"FEIS008008||2027-06-30": "2026-11-30T11:25:15"
+"FEIS008008||2027-06-30": "2026-11-30T11:25:15",
+"este|18|2027-08-31": "2026-12-01T13:11:34",
+"aversa||2027-06-30": "2026-12-01T13:11:34",
+"d215113ca432575c": "2026-12-01T13:11:34"
 },
 "places": {
 "como": {
@@ -535,7 +545,7 @@
 "complete": true
 },
 "aversa": {
-"at": "2026-11-16T18:00:38",
+"at": "2026-12-01T13:11:34",
 "complete": false
 },
 "CAIS011007": {
@@ -609,6 +619,10 @@
 "FEIS008008": {
 "at": "2026-11-30T11:25:15",
 "complete": false
+},
+"este": {
+"at": "2026-12-01T13:11:34",
+"complete": true
 }
 },
 "pdf": {
@@ -1222,7 +1236,12 @@
 "https://www.uat-napoli.it/interpello-nazionale-per-supplenza-su-classe-di-concorso-bb02-conversazione-inglese-is-rosmini-palma-campania-na/": "2026-11-30T11:25:15",
 "https://re.istruzioneer.gov.it/2026/11/30/interpello-per-nomine-ba02-c-o-liceo-scientifico-a-moro-2/": "2026-11-30T11:25:15",
 "https://mo.istruzioneer.gov.it/2026/11/30/interpello-per-supplenze-fino-a-10-giorni-d-d-pavullo/": "2026-12-01T00:36:00",
-"https://verona.istruzioneveneto.gov.it/index.php/interpelli-dicembre-2026/": "2026-12-01T00:36:00"
+"https://verona.istruzioneveneto.gov.it/index.php/interpelli-dicembre-2026/": "2026-12-01T00:36:00",
+"https://rovigo.istruzioneveneto.gov.it/2026/12/01/interpello-as12-discipline-letterarie-i-i-s-bruno-munari-castelmassa/": "2026-12-01T13:11:34",
+"https://www.mim.gov.it/web/bergamo/-/interpelli-per-il-conferimento-di-supplenza-personale-docente-n-115-1": "2026-12-01T13:11:34",
+"https://www.mim.gov.it/web/bergamo/-/interpelli-per-il-conferimento-di-supplenza-personale-docente-n-114-1": "2026-12-01T13:11:34",
+"https://www.mim.gov.it/web/como/-/interpello-i-c-san-fedele-4": "2026-12-01T13:11:34",
+"https://www.mim.gov.it/web/como/-/interpello-i-c-san-fedele-3": "2026-12-01T13:11:34"
 },
 "seeded": [
 "AT Chieti-Pescara",
@@ -1318,365 +1337,365 @@
 ],
 "health": {
 "AT Chieti-Pescara": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT L'Aquila": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Matera": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Potenza": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Catanzaro": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Cosenza": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Crotone": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Vibo Valentia": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Reggio Calabria": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Avellino": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Caserta": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Napoli": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Bologna": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Ferrara": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Forlì-Cesena": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Modena": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Parma": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Piacenza": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Ravenna": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Reggio Emilia": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Rimini": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Frosinone": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Rieti": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Roma": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Ascoli Piceno": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Pesaro Urbino": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Alessandria-Asti": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Biella": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Cuneo": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Novara": {
-"ok": "2026-11-30T11:25:15",
-"error": "RuntimeError: HTTP Error 502: Bad Gateway"
+"ok": "2026-12-01T13:11:34",
+"error": ""
 },
 "AT Torino": {
-"ok": "2026-11-30T11:25:15",
-"error": "RuntimeError: HTTP Error 502: Bad Gateway"
+"ok": "2026-12-01T13:11:34",
+"error": ""
 },
 "AT Verbania": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Vercelli": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Bari": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT BAT": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Brindisi": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Foggia": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "USR Sicilia": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Agrigento": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Caltanissetta-Enna": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Catania": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Messina": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Palermo": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Ragusa": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Siracusa": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Trapani": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Firenze": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Lucca": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Massa-Carrara": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Pistoia": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Prato": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Siena": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "USR Umbria": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "Interpelli aperti Umbria": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Belluno": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Padova": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Rovigo": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Treviso": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "Tabella Treviso": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Venezia": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Vicenza": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "Tabella Vicenza": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Arezzo": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Verona": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Bergamo": {
-"ok": "2026-11-30T11:25:15",
-"error": "HTTPError: HTTP Error 403: Forbidden"
+"ok": "2026-12-01T13:11:34",
+"error": ""
 },
 "AT Brescia": {
-"ok": "2026-11-30T11:25:15",
-"error": "HTTPError: HTTP Error 403: Forbidden"
+"ok": "2026-12-01T13:11:34",
+"error": ""
 },
 "AT Como": {
-"ok": "2026-11-30T11:25:15",
-"error": "HTTPError: HTTP Error 403: Forbidden"
+"ok": "2026-12-01T13:11:34",
+"error": ""
 },
 "AT Cremona": {
-"ok": "2026-11-30T11:25:15",
-"error": "HTTPError: HTTP Error 403: Forbidden"
+"ok": "2026-12-01T13:11:34",
+"error": ""
 },
 "AT Lecco": {
-"ok": "2026-11-30T11:25:15",
-"error": "HTTPError: HTTP Error 403: Forbidden"
+"ok": "2026-12-01T13:11:34",
+"error": ""
 },
 "AT Lodi": {
-"ok": "2026-11-30T11:25:15",
-"error": "HTTPError: HTTP Error 403: Forbidden"
+"ok": "2026-12-01T13:11:34",
+"error": ""
 },
 "AT Mantova": {
-"ok": "2026-11-30T11:25:15",
-"error": "HTTPError: HTTP Error 403: Forbidden"
+"ok": "2026-12-01T13:11:34",
+"error": ""
 },
 "AT Milano": {
-"ok": "2026-11-30T11:25:15",
-"error": "HTTPError: HTTP Error 403: Forbidden"
+"ok": "2026-12-01T13:11:34",
+"error": ""
 },
 "AT Monza Brianza": {
-"ok": "2026-11-30T11:25:15",
-"error": "HTTPError: HTTP Error 403: Forbidden"
+"ok": "2026-12-01T13:11:34",
+"error": ""
 },
 "AT Pavia": {
-"ok": "2026-11-30T11:25:15",
-"error": "HTTPError: HTTP Error 403: Forbidden"
+"ok": "2026-12-01T13:11:34",
+"error": ""
 },
 "AT Sondrio": {
-"ok": "2026-11-30T11:25:15",
-"error": "HTTPError: HTTP Error 403: Forbidden"
+"ok": "2026-12-01T13:11:34",
+"error": ""
 },
 "AT Varese": {
-"ok": "2026-11-30T11:25:15",
-"error": "HTTPError: HTTP Error 403: Forbidden"
+"ok": "2026-12-01T13:11:34",
+"error": ""
 },
 "AT Cagliari": {
-"ok": "2026-11-30T11:25:15",
-"error": "HTTPError: HTTP Error 403: Forbidden"
+"ok": "2026-12-01T13:11:34",
+"error": ""
 },
 "AT Nuoro": {
-"ok": "2026-11-30T11:25:15",
-"error": "HTTPError: HTTP Error 403: Forbidden"
+"ok": "2026-12-01T13:11:34",
+"error": ""
 },
 "AT Oristano": {
-"ok": "2026-11-30T11:25:15",
-"error": "HTTPError: HTTP Error 403: Forbidden"
+"ok": "2026-12-01T13:11:34",
+"error": ""
 },
 "AT Sassari": {
-"ok": "2026-11-30T11:25:15",
-"error": "HTTPError: HTTP Error 403: Forbidden"
+"ok": "2026-12-01T13:11:34",
+"error": ""
 },
 "AT Campobasso": {
-"ok": "2026-11-30T11:25:15",
-"error": "HTTPError: HTTP Error 403: Forbidden"
+"ok": "2026-12-01T13:11:34",
+"error": ""
 },
 "AT Isernia": {
-"ok": "2026-11-30T11:25:15",
-"error": "HTTPError: HTTP Error 403: Forbidden"
+"ok": "2026-12-01T13:11:34",
+"error": ""
 },
 "AT Genova": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Imperia": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT La Spezia": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Savona": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Gorizia": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Pordenone": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Trieste": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 },
 "AT Udine": {
-"ok": "2026-12-01T00:36:00",
+"ok": "2026-12-01T13:11:34",
 "error": ""
 }
 },
-"heartbeat": "2026-11-30"
+"heartbeat": "2026-12-01"
 }
