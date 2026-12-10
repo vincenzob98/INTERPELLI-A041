@@ -348,7 +348,8 @@
 "https://tp.usr.sicilia.it/interpello-per-supplenza-per-n-4-ore-settimanali-fino-al-08-06-2027-c-d-c-a041/": "2026-12-10T00:24:40",
 "https://www.ust.fi.it/interpello-per-supplenza-per-n-4-ore-settimanali-fino-al-08-06-2027-c-d-c-a041-scienze-e-tecnologie-informatiche-a-s-2026-2027/": "2026-12-10T00:24:40",
 "https://cl-en.usr.sicilia.it/interpello-per-supplenza-per-n-4-ore-settimanali-fino-al-08-06-2027-c-d-c-a041-scienze-e-tecnologie-informatiche/": "2026-12-10T00:24:40",
-"https://www.istruzionepiemonte.it/torino/2026/12/09/interpello-per-supplenza-per-n-4-ore-settimanali-fino-al-08-06-2027-c-d-c-a041-scienze-e-tecnologie-informatiche-a-s-2026-2027/": "2026-12-10T00:24:40"
+"https://www.istruzionepiemonte.it/torino/2026/12/09/interpello-per-supplenza-per-n-4-ore-settimanali-fino-al-08-06-2027-c-d-c-a041-scienze-e-tecnologie-informatiche-a-s-2026-2027/": "2026-12-10T00:24:40",
+"https://tp.usr.sicilia.it/interpello-per-supplenza-per-n-4-ore-settimanali-fino-al-08-06-2027-c-d-c-a041-scienze-e-tecnologie-informatiche-a-s-2026-2027/": "2026-12-10T12:29:05"
 },
 "fps": {
 "969c92e1f644f76e": "2026-11-04T18:48:19",
@@ -1294,7 +1295,8 @@
 "https://www.usr.sicilia.it/interpello-nazionale-per-supplenza-cdc-ba02-bitetto-ba/": "2026-12-04T18:11:36",
 "https://www.mim.gov.it/web/bergamo/-/interpelli-per-il-conferimento-di-supplenza-personale-docente-n-119-1": "2026-12-04T18:11:36",
 "https://www.mim.gov.it/web/bergamo/-/interpelli-per-il-conferimento-di-supplenza-personale-docente-n-120-1": "2026-12-07T12:57:39",
-"https://www.mim.gov.it/web/bergamo/-/interpelli-per-il-conferimento-di-supplenza-personale-docente-n-121-1": "2026-12-10T00:24:40"
+"https://www.mim.gov.it/web/bergamo/-/interpelli-per-il-conferimento-di-supplenza-personale-docente-n-121-1": "2026-12-10T00:24:40",
+"https://www.mim.gov.it/web/bergamo/-/interpelli-per-il-conferimento-di-supplenza-personale-docente-n-122-1": "2026-12-10T12:29:05"
 },
 "seeded": [
 "AT Chieti-Pescara",
@@ -1390,347 +1392,347 @@
 ],
 "health": {
 "AT Chieti-Pescara": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT L'Aquila": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Matera": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Potenza": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Catanzaro": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Cosenza": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Crotone": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Vibo Valentia": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Reggio Calabria": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Avellino": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Caserta": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Napoli": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Bologna": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Ferrara": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Forlì-Cesena": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Modena": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Parma": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Piacenza": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Ravenna": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Reggio Emilia": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Rimini": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Frosinone": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Rieti": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Roma": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Ascoli Piceno": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Pesaro Urbino": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Alessandria-Asti": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Biella": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Cuneo": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Novara": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Torino": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Verbania": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Vercelli": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Bari": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT BAT": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Brindisi": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Foggia": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "USR Sicilia": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Agrigento": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Caltanissetta-Enna": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Catania": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Messina": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Palermo": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Ragusa": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Siracusa": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Trapani": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Firenze": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Lucca": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Massa-Carrara": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Pistoia": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Prato": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Siena": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "USR Umbria": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "Interpelli aperti Umbria": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Belluno": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Padova": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Rovigo": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Treviso": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "Tabella Treviso": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Venezia": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Vicenza": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "Tabella Vicenza": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Arezzo": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Verona": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Bergamo": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Brescia": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Como": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Cremona": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Lecco": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Lodi": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Mantova": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Milano": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Monza Brianza": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Pavia": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Sondrio": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Varese": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Cagliari": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Nuoro": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Oristano": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Sassari": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Campobasso": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Isernia": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Genova": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Imperia": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT La Spezia": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Savona": {
-"ok": "2026-12-10T00:24:40",
+"ok": "2026-12-10T12:29:05",
 "error": ""
 },
 "AT Gorizia": {
@@ -1750,5 +1752,5 @@
 "error": "URLError: <urlopen error timed out>"
 }
 },
-"heartbeat": "2026-12-09"
+"heartbeat": "2026-12-10"
 }
